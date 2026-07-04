@@ -1,0 +1,1 @@
+# This is git tutorial for june 30 class SCM by Prof. Galadanci
